@@ -1,0 +1,180 @@
+a=10
+a
+10
+print(a)
+10
+type(a)
+<class 'int'>
+b=10
+print(b)
+10
+id(a)
+140709467280792
+id(b)
+140709467280792
+b=20
+id(b)
+140709467281112
+
+a
+10
+a=20
+a
+20
+id(a)
+140709467281112
+a="saravanan"
+print(a)
+saravanan
+a
+'saravanan'
+type(a)
+<class 'str'>
+c=20.5
+type(c)
+<class 'float'>
+#Singline Comments
+'''multi line comments
+to understand why we
+have written book'''
+'multi line comments\nto understand why we\nhave written book'
+"""
+Multi line comments
+"""
+'\nMulti line comments\n'
+a="True"
+type(a)
+<class 'str'>
+a=True
+type(a)
+<class 'bool'>
+#Type Conversion
+x='123'
+y=int(x)
+type(x)
+<class 'str'>
+type(y)
+<class 'int'>
+z=float(x)
+z
+123.0
+x='123.2'
+y=int(x)
+Traceback (most recent call last):
+  File "<pyshell#40>", line 1, in <module>
+    y=int(x)
+ValueError: invalid literal for int() with base 10: '123.2'
+y=float(x)
+type(y)
+<class 'float'>
+z=int(y)
+z
+123
+a=10
+b=10
+c=10
+print(a)
+10
+print(b)
+10
+print(c)
+10
+a=b=c=10
+print(a)
+10
+print(b)
+10
+print(c)
+10
+a,b,c=10
+Traceback (most recent call last):
+  File "<pyshell#55>", line 1, in <module>
+    a,b,c=10
+TypeError: cannot unpack non-iterable int object
+a,b,c=10,10,10
+print(a)
+10
+print(b)
+10
+print(c)
+10
+#Operation
+a=3
+b=4
+a+b
+7
+a*b
+12
+b-a
+1
+b/a
+1.3333333333333333
+b%a
+1
+b//a
+1
+a**b
+81
+3*3*3*3
+81
+s="hello"
+type(s)
+<class 'str'>
+s[0]
+'h'
+s[-1]
+'o'
+s[4]
+'o'
+#slicing
+s[0:3]
+'hel'
+s[0:2]
+'he'
+#Bodmas
+a=((3*4)-5+12/2)
+a
+13.0
+a=input("Enter the name: ")
+Enter the name: saravanan
+b=input("Enter your location:")
+Enter your location:bangalore
+a
+'saravanan'
+b
+'bangalore'
+c=input("Enter your age:")
+Enter your age:35
+type(a)
+<class 'str'>
+type(b)
+<class 'str'>
+type(c)
+<class 'str'>
+c=int(input("Enter your age:"))
+Enter your age:35
+type(c)
+<class 'int'>
+
+=============== RESTART: C:/Users/sarav/OneDrive/Documents/day1.py ===============
+Enter the principal amount: 100000
+Enter the rate: 10
+Enter the number years: 1
+Simple Interest is:  10000.0
+
+#Simple Interest
+#i=p*r*t
+p=float(input("Enter the principal amount: "))
+r=float(input("Enter the rate: "))
+t=float(input("Enter the number years: "))
+
+i=p*(r/100)*t
+
+print("Simple Interest is: ",i)
+
+
+
+
+
+
+
